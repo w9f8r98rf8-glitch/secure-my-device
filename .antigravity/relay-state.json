@@ -1,1 +1,1 @@
-{"v":1,"room":"d64dde24-a486-4c74-9efe-d1e1e205c889","lastSeq":0,"answered":[],"handled":[],"cancelled":[],"msgChat":[],"inflight":[],"replies":[],"roomChats":[]}
+{"v":1,"room":"d64dde24-a486-4c74-9efe-d1e1e205c889","lastSeq":5,"answered":["69c9fb81-cf64-46fc-bbf9-0778a6020cf6"],"handled":[],"cancelled":[],"msgChat":[["69c9fb81-cf64-46fc-bbf9-0778a6020cf6",{"chatId":"8ca525ed-93a1-4275-893b-7d8df3df9f02","id":"69c9fb81-cf64-46fc-bbf9-0778a6020cf6"}]],"inflight":[],"replies":[],"roomChats":[["8ca525ed-93a1-4275-893b-7d8df3df9f02",{"name":"Secure my device"}]]}
